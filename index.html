@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Capture Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Capture More Leads and Grow Your Business</h1>
+            <p>Fill out the form below and discover how we can help you attract more customers.</p>
+            <a href="#form-section" class="btn">Get Started</a>
+        </div>
+    </section>
+    
+    <section class="benefits">
+        <div class="container">
+            <h2>Why Choose Our Solution?</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Better Organization</h3>
+                    <p>Keep all your leads and contacts organized in one place.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Higher Conversion</h3>
+                    <p>Capture leads efficiently and increase your sales opportunities.</p>
+                </div>
+
+                <div class="card">
+                    <h3>More Productivity</h3>
+                    <p>Automate processes and focus on what really matters.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="form-section" class="form-section">
+        <div class="container">
+
+            <h2>Request Contact</h2>
+
+            <form id="leadForm">
+
+                <input type="text" id="name" placeholder="Your name" required />
+                <input type="email" id="email" placeholder="Your email" required />
+                <input type="tel" id="phone" placeholder="Your phone number" required />
+
+                <select id="interest" required>
+                    <option value="">Select your interest</option>
+                    <option value="Landing Page">Landing Page</option>
+                    <option value="CRM System">CRM System</option>
+                    <option value="Automation">Automation</option>
+                </select>
+
+                <button type="submit" id="submitButton">Submit</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
